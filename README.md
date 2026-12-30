@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0142-linked-list-cycle-ii) |
+| [0997-find-the-town-judge](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0997-find-the-town-judge) |
 ## Linked List
 |  |
 | ------- |
@@ -36,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0148-sort-list) |
+## Array
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0997-find-the-town-judge) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/manojgarikapati0-beep/LeetCode_Repo/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
